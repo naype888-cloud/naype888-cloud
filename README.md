@@ -3,8 +3,6 @@
 <div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/titre_incertitude.png"><img src="assets/titre_incertitude.png" alt="De l'incertitude élémentaire dimensionnelle et de ses conséquences physiques" width="860"></picture>
 
-**"De l'incertitude élémentaire dimensionnelle et de ses conséquences physiques"**
-
 </div>
 
 **Trois axes spatiaux (x, y, z) et une seule variable d — arbitrairement grande, la même pour les positions le long de chaque axe et pour l'espace de Hilbert ℂᵈ.**
@@ -62,7 +60,7 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 </details>
 
 <details>
-<summary><b>📑 Index complet &amp; Contrafuerte (00–30) — <i>Cliquer pour déplier la table numérotée et les clés de synthèse</i></b></summary>
+<summary><b>📑 Index complet &amp; Contrefort (00–30) — <i>Cliquer pour déplier la table numérotée et les clés de synthèse</i></b></summary>
 <br>
 
 | # | Dépôt | Thème / Fonction | Rôle dans le système |
@@ -70,19 +68,19 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 | **00** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | En-tête (2 colonnes) |
 | **01** | [`nava-robertson-schrodinger`](https://github.com/naype888-cloud/nava-robertson-schrodinger) | Incertitude élémentaire dimensionnelle | Mosaïque · Socle `01` |
 | **02** | [`nrs3-golab`](https://github.com/naype888-cloud/nrs3-golab) | Inégalité de Gołąb–Ehrenfest sur réseau | Mosaïque · `01 → 02` |
-| **03** | [`Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity) | Temps propre et relativité générale discrète | Mosaïque · `01+02 → 03` |
+| **03** | [`Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity) | Temps propre relativiste et relativité générale discrète | Mosaïque · `01+02 → 03` |
 | **04** | [`nrs3-mandelstam-tamm-cramer-rao`](https://github.com/naype888-cloud/nrs3-mandelstam-tamm-cramer-rao) | Limite de vitesse quantique et Cramér–Rao | Mosaïque · `01+03 → 04` |
 | **05** | [`YM-By-Perelmans-surgery-method`](https://github.com/naype888-cloud/YM-By-Perelmans-surgery-method) | Écart de masse de Yang–Mills (Kogut–Susskind) | Mosaïque · `01+03 → 05` |
 | **06** | [`nrs3-horizonte-bits`](https://github.com/naype888-cloud/nrs3-horizonte-bits) | Horizon des bits et radiation de Hawking | Mosaïque · `∑ 01+05+11+12+13` |
 | **07** | [`nrs3-quantum-information`](https://github.com/naype888-cloud/nrs3-quantum-information) | Pont Bekenstein–Landauer sur Mathlib pur | Mosaïque · `∑ 01+02+11+14` |
 | **08** | [`nrs3-cristales`](https://github.com/naype888-cloud/nrs3-cristales) | Symétries et réseaux cristallins | Mosaïque · `01+07 → 08` |
-| **09** | [`nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | Chaîne tight-binding et table périodique | Mosaïque · `01+08 → 09` |
+| **09** | [`nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | Chaîne à liaisons fortes et table périodique | Mosaïque · `01+08 → 09` |
 | **10** | [`nrs3-completude`](https://github.com/naype888-cloud/nrs3-completude) | Complétude constructive et clôture | Mosaïque · `01..09 → 10` |
 | **11** | [`nrs3-bekenstein`](https://github.com/naype888-cloud/nrs3-bekenstein) | Borne d'entropie de Bekenstein | Fusionné dans `06` et `07` |
 | **12** | [`nrs3-de-sitter`](https://github.com/naype888-cloud/nrs3-de-sitter) | Horizon de de Sitter et paires `+/-` | Fusionné dans `06` |
 | **13** | [`nrs3-rovelli-lqg`](https://github.com/naype888-cloud/nrs3-rovelli-lqg) | Gravité quantique à boucles (LQG) | Fusionné dans `06` |
 | **14** | [`nrs3-landauer-carnot`](https://github.com/naype888-cloud/nrs3-landauer-carnot) | Coût minimal d'effacement Landauer–Carnot | Fusionné dans `07` |
-| **15–27** | [`marco-teorico`](https://github.com/naype888-cloud/marco-teorico) | Paquet unifié du contrafuerte (13 modules) | Socle auxiliaire |
+| **15–27** | [`marco-teorico`](https://github.com/naype888-cloud/marco-teorico) | Paquet unifié du contrefort (13 modules) | Socle auxiliaire |
 | **15** | [`nrs3-penrose`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-penrose) | Effondrement gravitationnel de Diósi–Penrose | Dans `marco-teorico` |
 | **16** | [`nrs3-uncertainty-cone`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-uncertainty-cone) | Cône d'incertitude causal `SL(2, ℂ)` | Dans `marco-teorico` |
 | **17** | [`nrs3-defect-curvature`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-defect-curvature) | Courbure par défauts sur réseau | Dans `marco-teorico` |
@@ -238,29 +236,29 @@ Le théorème central [`TotalUnifiedGap.totalUnifiedGap_pos`](https://github.com
 ## 🔬 Les Résultats : Théorèmes Vérifiés par Machine (`0 sorry`)
 
 <details>
-<summary><b>🔬 Les Résultats : Théorèmes Vérifiés par Machine (0 sorry) (18 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<summary><b>📋 Table des 18 théorèmes vérifiés — <i>Cliquer pour déplier</i></b></summary>
 <br>
 
 | Théorème Lean 4 | Énoncé | Origine |
 |:---|:---|:---:|
-| `TotalUnifiedGap.YM_mass_gap_wightman` | ∃ Δ > 0, E({p ∈ V̄₊ : 0 < p₀ < Δ}) = 0 | TotalUnifiedGap |
-| `TotalUnifiedGap.total_unified_gap_master_bridge` | HasSpectralMassGap(E, Δ_total) | TotalUnifiedGap |
-| `TotalUnifiedGap.totalUnifiedGap_pos` | Δ_total = min((1) Δ_KS, min((2) Δ_glue, (3) floor)) > 0 | TotalUnifiedGap |
-| `TotalUnifiedGap.gravitationalCoupling_canonical` | α_G ≡ Gm²/ħc = Λ²_YM · C_M(4)/M_P² ≈ 10⁻³⁸ | TotalUnifiedGap |
-| `TotalUnifiedGap.newton_force_of_defect_masses` | F_G = G·M₁·M₂/r² (champ faible) | TotalUnifiedGap |
-| `TotalUnifiedGap.kogutSusskindGap_pos` | (1) λ_E − 2N·∣Plq∣·λ_B > 0 | TotalUnifiedGap |
-| `TotalUnifiedGap.glueballGap_pos` | (2) Δ_glue = σ·R > 0 | TotalUnifiedGap |
-| `TotalUnifiedGap.stringTension_pos` | σ(t, t′) = ln(t′/t) > 0 (0 < t < t′) | TotalUnifiedGap |
-| `TotalUnifiedGap.transverseFloor_pos` | (3) √min(1/4, C_M(4)/L²) > 0 (∀ L > 0) | TotalUnifiedGap |
-| `TotalUnifiedGap.massSq4_pos` | C_M(4) = (94 − 42√5)/5 ≈ 0,017029 > 0 | TotalUnifiedGap |
-| `TotalUnifiedGap.massSq4_lt_szego` | C_M(4) < π²/3 − 3 ≈ 0,289868 | TotalUnifiedGap |
-| `TightBindingChain.centeredGramDefect_alongX_eq_zero_iff` | défaut de Gram centré sur l'axe x = 0 ⇔ N = 2 ∨ N = 3 (N ≥ 2) ; idem y, z | Physlib #1725 |
-| `TightBindingChain.bracket_cubePairs_eq_zero_iff` | p ≠ q : [O_p, O_q] = 0 ⇔ p et q sur des axes différents | Physlib #1986 |
-| `TightBindingChain.tendsto_uncertaintyRatio` | N → ∞ : C_N → √(π²/3 − 2) ≈ 1,1357 | Physlib #1734 (nom : #1792) |
-| `TightBindingChain.uncertaintyRatio_lt_uncertaintyRatio` | 4 ≤ N < N′ ⇒ C_N < C_N′ | Physlib #1735 (nom : #1792) |
-| `TightBindingChain.mandelstamTammRatio_maxCurrentState` | ⟨J⟩² / (4·Var(H)·Var(X)) = 1/C_N² dans l'état de courant maximal | Physlib #1739 |
-| `AlgState.covarianceForm_map_le` | Φ(X)⋆Φ(X) ≤ Φ(X⋆X) ⇒ C_ω(ΦX, ΦX) ≤ C_ω′(X, X) | Physlib #1844 |
-| `Fermion.Dirac.isLeast_size_isCliffordFamily` | {γ^μ, γ^ν} = 2η^{μν} : la plus petite taille n des matrices est 4 | Physlib #1768 |
+| <code>TotalUnifiedGap.<wbr>YM_mass_gap_wightman</code> | ∃ Δ > 0, E({p ∈ V̄₊ : 0 < p₀ < Δ}) = 0 | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>total_unified_gap_<wbr>master_bridge</code> | HasSpectralMassGap(E, Δ_total) | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>totalUnifiedGap_pos</code> | Δ_total = min((1) Δ_KS, min((2) Δ_glue, (3) floor)) > 0 | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>gravitationalCoupling_<wbr>canonical</code> | α_G ≡ Gm²/ħc = Λ²_YM · C_M(4)/M_P² ≈ 10⁻³⁸ | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>newton_force_of_<wbr>defect_masses</code> | F_G = G·M₁·M₂/r² (champ faible) | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>kogutSusskindGap_pos</code> | (1) λ_E − 2N·∣Plq∣·λ_B > 0 | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>glueballGap_pos</code> | (2) Δ_glue = σ·R > 0 | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>stringTension_pos</code> | σ(t, t′) = ln(t′/t) > 0 (0 < t < t′) | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>transverseFloor_pos</code> | (3) √min(1/4, C_M(4)/L²) > 0 (∀ L > 0) | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>massSq4_pos</code> | C_M(4) = (94 − 42√5)/5 ≈ 0,017029 > 0 | TotalUnifiedGap |
+| <code>TotalUnifiedGap.<wbr>massSq4_lt_szego</code> | C_M(4) < π²/3 − 3 ≈ 0,289868 | TotalUnifiedGap |
+| <code>TightBindingChain.<wbr>centeredGramDefect_<wbr>alongX_eq_zero_iff</code> | défaut de Gram centré sur l'axe x = 0 ⇔ N = 2 ∨ N = 3 (N ≥ 2) ; idem y, z | Physlib #1725 |
+| <code>TightBindingChain.<wbr>bracket_cubePairs_<wbr>eq_zero_iff</code> | p ≠ q : [O_p, O_q] = 0 ⇔ p et q sur des axes différents | Physlib #1986 |
+| <code>TightBindingChain.<wbr>tendsto_<wbr>uncertaintyRatio</code> | N → ∞ : C_N → √(π²/3 − 2) ≈ 1,1357 | Physlib #1734 (nom : #1792) |
+| <code>TightBindingChain.<wbr>uncertaintyRatio_<wbr>lt_uncertaintyRatio</code> | 4 ≤ N < N′ ⇒ C_N < C_N′ | Physlib #1735 (nom : #1792) |
+| <code>TightBindingChain.<wbr>mandelstamTammRatio_<wbr>maxCurrentState</code> | ⟨J⟩² / (4·Var(H)·Var(X)) = 1/C_N² dans l'état de courant maximal | Physlib #1739 |
+| <code>AlgState.<wbr>covarianceForm_map_le</code> | Φ(X)⋆Φ(X) ≤ Φ(X⋆X) ⇒ C_ω(ΦX, ΦX) ≤ C_ω′(X, X) | Physlib #1844 |
+| <code>Fermion.Dirac.<wbr>isLeast_size_<wbr>isCliffordFamily</code> | {γ^μ, γ^ν} = 2η^{μν} : la plus petite taille n des matrices est 4 | Physlib #1768 |
 
 </details>
 
