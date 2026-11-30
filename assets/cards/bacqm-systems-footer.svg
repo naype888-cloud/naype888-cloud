@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="992" height="138" viewBox="0 0 992 138" role="img" aria-label="bacqm-systems · Substrat et Moteur">
+<rect x="8.5" y="8.5" width="975" height="121" rx="8" fill="#FFFFFF" stroke="#0969DA" stroke-width="1.5"/>
+<path transform="translate(24.5,24.5)" fill="#57606A" d="M4 4a4 4 0 0 1 8 0v2h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h1V4Zm2 2h4V4a2 2 0 1 0-4 0v2Zm-3 4v4h10v-4H3Z"/>
+<text x="48.5" y="39.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#0969DA">bacqm-systems · Substrat &amp; Moteur</text>
+<rect x="828.5" y="21.5" width="142" height="22" rx="10" fill="none" stroke="#D4A72C"/>
+<text x="899.0" y="37.5" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#9A6700">Système / Moteur</text>
+<text x="24.5" y="68.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16.5" fill="#24292F">Substrat matériel, noyau Linux (nava_brain, nava_zzram) &amp; implémentation opérationnelle :</text>
+<text x="24.5" y="90.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16.5" fill="#24292F">traduction de la chaîne formelle (01..10) en systèmes physiques et informatiques réels.</text>
+<circle cx="29.5" cy="111" r="5.5" fill="#2DA44E"/>
+<text x="40.5" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#57606A">Lean 4 / C / Python</text>
+<rect x="842" y="100" width="128" height="22" rx="8" fill="#DDF4FF" stroke="#54AEFF"/>
+<text x="906.0" y="115" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#0550AE">∑ Moteur 01..10</text>
+</svg>

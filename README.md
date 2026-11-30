@@ -16,7 +16,7 @@ Avant toute physique, le socle construit dans `Mathlib` est de l'algèbre pure d
 
 <div align="center">
 
-<a href="https://github.com/naype888-cloud/bacqm-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-bacqm-systems-header.svg"><img src="assets/cards/00-bacqm-systems-header.svg" alt="00 · bacqm-systems" width="768"></picture></a><br>
+<a href="https://github.com/naype888-cloud/lean4-commits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-lean4-commits-header.svg"><img src="assets/cards/00-physlib-lean4-commits-header.svg" alt="00 · Physlib et lean4-commits (53 PRs fusionnées)" width="768"></picture></a><br>
 <a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-nrs3-golab.svg"><img src="assets/cards/02-nrs3-golab.svg" alt="02 · nrs3-golab" width="380"></picture></a><br>
 <a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-proper-time-general-relativity.svg"><img src="assets/cards/03-proper-time-general-relativity.svg" alt="03 · Proper-Time-General-Relativity" width="380"></picture></a>
@@ -26,7 +26,8 @@ Avant toute physique, le socle construit dans `Mathlib` est de l'algèbre pure d
 <a href="https://github.com/naype888-cloud/nrs3-quantum-information"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/07-nrs3-quantum-information.svg"><img src="assets/cards/07-nrs3-quantum-information.svg" alt="07 · nrs3-quantum-information" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/nrs3-cristales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/08-nrs3-cristales.svg"><img src="assets/cards/08-nrs3-cristales.svg" alt="08 · nrs3-cristales" width="380"></picture></a><br>
 <a href="https://github.com/naype888-cloud/nrs3-tightbinding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/09-nrs3-tightbinding.svg"><img src="assets/cards/09-nrs3-tightbinding.svg" alt="09 · nrs3-tightbinding" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-completude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/10-nrs3-completude.svg"><img src="assets/cards/10-nrs3-completude.svg" alt="10 · nrs3-completude" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-completude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/10-nrs3-completude.svg"><img src="assets/cards/10-nrs3-completude.svg" alt="10 · nrs3-completude" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/bacqm-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/bacqm-systems-footer.svg"><img src="assets/cards/bacqm-systems-footer.svg" alt="bacqm-systems · Substrat et Moteur" width="768"></picture></a>
 
 **Eduardo Nava Hernández**  
 
@@ -50,12 +51,12 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 ---
 
 <details>
-<summary><b>📑 Index complet &amp; Contrefort (00–30) — <i>Cliquer pour déplier la table numérotée et les clés de synthèse</i></b></summary>
+<summary><b>📑 Index complet &amp; Contrefort (00–29) — <i>Cliquer pour déplier la table numérotée et les clés de synthèse</i></b></summary>
 <br>
 
 | # | Dépôt | Thème / Fonction | Rôle dans le système |
 |:--:|:--|:--|:--|
-| **00** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | En-tête (2 colonnes) |
+| **00** | [`lean4-commits`](https://github.com/naype888-cloud/lean4-commits) & [`physlib`](https://github.com/naype888-cloud/physlib) | Socle Lean 4 et 53 PRs fusionnées dans `Physlib` | En-tête (2 colonnes) |
 | **01** | [`nava-robertson-schrodinger`](https://github.com/naype888-cloud/nava-robertson-schrodinger) | Incertitude élémentaire dimensionnelle | Mosaïque · Socle `01` |
 | **02** | [`nrs3-golab`](https://github.com/naype888-cloud/nrs3-golab) | Inégalité de Gołąb–Ehrenfest sur réseau | Mosaïque · `01 → 02` |
 | **03** | [`Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity) | Temps propre relativiste et relativité générale discrète | Mosaïque · `01+02 → 03` |
@@ -84,14 +85,13 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 | **25** | [`nrs3-cube`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-cube) | Cube canonique NRS³ | Dans `marco-teorico` |
 | **26** | [`nrs3-dark`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-dark) | Secteur sombre / fluctuation | Dans `marco-teorico` |
 | **27** | [`nrs3-variations`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-variations) | Calcul variationnel discret | Dans `marco-teorico` |
-| **28** | [`lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | Journal des preuves Lean 4 / Physlib | Journal technique |
-| **29** | [`BACQM-NRS3`](https://github.com/naype888-cloud/BACQM-NRS3) | Archive historique fondatrice | Archive |
-| **30** | [`physlib`](https://github.com/naype888-cloud/physlib) | Contributions amont à `Physlib` | 53 PRs fusionnées |
+| **28** | [`BACQM-NRS3`](https://github.com/naype888-cloud/BACQM-NRS3) | Archive historique fondatrice | Archive |
+| **29** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | Pied de mosaïque (2 colonnes) |
 
 </details>
 
 <details>
-<summary><b>🔒 00 · Substrat &amp; Moteur d'Exécution Propriétaire (Kernel &amp; Hardware Engine) — <i>Cliquer pour déplier le protocole d'accès</i></b></summary>
+<summary><b>🔒 Substrat &amp; Moteur d'Exécution Propriétaire (Kernel &amp; Hardware Engine) — <i>Cliquer pour déplier le protocole d'accès</i></b></summary>
 <br>
 
 > **Substrat bare-metal et modules du noyau Linux :**  
