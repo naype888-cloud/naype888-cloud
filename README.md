@@ -16,22 +16,17 @@ Avant toute physique, le socle construit dans `Mathlib` est de l'algèbre pure d
 
 <div align="center">
 
-<a href="https://github.com/naype888-cloud/bacqm-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-bacqm-substrate.svg"><img src="assets/cards/00-bacqm-substrate.svg" alt="00 · bacqm-substrate" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-proper-time-general-relativity.svg"><img src="assets/cards/02-proper-time-general-relativity.svg" alt="02 · Proper-Time-General-Relativity" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-mandelstam-tamm-cramer-rao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-mandelstam-tamm-cramer-rao.svg"><img src="assets/cards/03-mandelstam-tamm-cramer-rao.svg" alt="03 · nrs3-mandelstam-tamm-cramer-rao" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/YM-By-Perelmans-surgery-method"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/04-ym-perelman-surgery.svg"><img src="assets/cards/04-ym-perelman-surgery.svg" alt="04 · YM-By-Perelmans-surgery-method" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-horizonte-bits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/05-nrs3-horizonte-bits.svg"><img src="assets/cards/05-nrs3-horizonte-bits.svg" alt="05 · nrs3-horizonte-bits" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/nrs3-quantum-information"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/06-nrs3-quantum-information.svg"><img src="assets/cards/06-nrs3-quantum-information.svg" alt="06 · nrs3-quantum-information" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-tightbinding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/07-nrs3-tightbinding.svg"><img src="assets/cards/07-nrs3-tightbinding.svg" alt="07 · nrs3-tightbinding" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/nrs3-cristales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/08-nrs3-cristales.svg"><img src="assets/cards/08-nrs3-cristales.svg" alt="08 · nrs3-cristales" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-completude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/09-nrs3-completude.svg"><img src="assets/cards/09-nrs3-completude.svg" alt="09 · nrs3-completude" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/10-nrs3-golab.svg"><img src="assets/cards/10-nrs3-golab.svg" alt="10 · nrs3-golab" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-de-sitter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/11-nrs3-de-sitter.svg"><img src="assets/cards/11-nrs3-de-sitter.svg" alt="11 · nrs3-de-sitter" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/nrs3-penrose"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/12-nrs3-penrose.svg"><img src="assets/cards/12-nrs3-penrose.svg" alt="12 · nrs3-penrose" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-rovelli-lqg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/13-nrs3-rovelli-lqg.svg"><img src="assets/cards/13-nrs3-rovelli-lqg.svg" alt="13 · nrs3-rovelli-lqg" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/nrs3-uncertainty-cone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/14-nrs3-uncertainty-cone.svg"><img src="assets/cards/14-nrs3-uncertainty-cone.svg" alt="14 · nrs3-uncertainty-cone" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/lean4-commits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/15-lean4-physlib-commits.svg"><img src="assets/cards/15-lean4-physlib-commits.svg" alt="15 · lean4-commits" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/bacqm-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-bacqm-systems-header.svg"><img src="assets/cards/00-bacqm-systems-header.svg" alt="00 · bacqm-systems" width="768"></picture></a><br>
+<a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-nrs3-golab.svg"><img src="assets/cards/02-nrs3-golab.svg" alt="02 · nrs3-golab" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-proper-time-general-relativity.svg"><img src="assets/cards/03-proper-time-general-relativity.svg" alt="03 · Proper-Time-General-Relativity" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-mandelstam-tamm-cramer-rao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/04-mandelstam-tamm-cramer-rao.svg"><img src="assets/cards/04-mandelstam-tamm-cramer-rao.svg" alt="04 · nrs3-mandelstam-tamm-cramer-rao" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/YM-By-Perelmans-surgery-method"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/05-ym-perelman-surgery.svg"><img src="assets/cards/05-ym-perelman-surgery.svg" alt="05 · YM-By-Perelmans-surgery-method" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-horizonte-bits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/06-nrs3-horizonte-bits.svg"><img src="assets/cards/06-nrs3-horizonte-bits.svg" alt="06 · nrs3-horizonte-bits" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/nrs3-quantum-information"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/07-nrs3-quantum-information.svg"><img src="assets/cards/07-nrs3-quantum-information.svg" alt="07 · nrs3-quantum-information" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-cristales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/08-nrs3-cristales.svg"><img src="assets/cards/08-nrs3-cristales.svg" alt="08 · nrs3-cristales" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/nrs3-tightbinding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/09-nrs3-tightbinding.svg"><img src="assets/cards/09-nrs3-tightbinding.svg" alt="09 · nrs3-tightbinding" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-completude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/10-nrs3-completude.svg"><img src="assets/cards/10-nrs3-completude.svg" alt="10 · nrs3-completude" width="380"></picture></a>
 
 **Eduardo Nava Hernández**  
 
@@ -63,6 +58,47 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 > L'ensemble des fondements mathématiques et des modèles satellites sont publiés en libre accès. Pour les spécifications techniques, les bancs d'essai et le protocole d'évaluation matérielle sous accord de confidentialité stricte (NDA) :  
 > 
 > 🔗 👉 [**Accéder au protocole d'évaluation et banc d'essai dans `naype888-cloud/bacqm-systems`**](https://github.com/naype888-cloud/bacqm-systems#-acc%C3%A8s-au-substrat-bare-metal--banc-dessai-d%C3%A9monstrations--programmes-pilotes)
+
+</details>
+
+<details>
+<summary><b>📑 Index complet &amp; Contrafuerte (00–30) — <i>Cliquer pour déplier la table numérotée et les clés de synthèse</i></b></summary>
+<br>
+
+| # | Dépôt | Thème / Fonction | Rôle dans le système |
+|:--:|:--|:--|:--|
+| **00** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | En-tête (2 colonnes) |
+| **01** | [`nava-robertson-schrodinger`](https://github.com/naype888-cloud/nava-robertson-schrodinger) | Incertitude élémentaire dimensionnelle | Mosaïque · Socle `01` |
+| **02** | [`nrs3-golab`](https://github.com/naype888-cloud/nrs3-golab) | Inégalité de Gołąb–Ehrenfest sur réseau | Mosaïque · `01 → 02` |
+| **03** | [`Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity) | Temps propre et relativité générale discrète | Mosaïque · `01+02 → 03` |
+| **04** | [`nrs3-mandelstam-tamm-cramer-rao`](https://github.com/naype888-cloud/nrs3-mandelstam-tamm-cramer-rao) | Limite de vitesse quantique et Cramér–Rao | Mosaïque · `01+03 → 04` |
+| **05** | [`YM-By-Perelmans-surgery-method`](https://github.com/naype888-cloud/YM-By-Perelmans-surgery-method) | Écart de masse de Yang–Mills (Kogut–Susskind) | Mosaïque · `01+03 → 05` |
+| **06** | [`nrs3-horizonte-bits`](https://github.com/naype888-cloud/nrs3-horizonte-bits) | Horizon des bits et radiation de Hawking | Mosaïque · `∑ 01+05+11+12+13` |
+| **07** | [`nrs3-quantum-information`](https://github.com/naype888-cloud/nrs3-quantum-information) | Pont Bekenstein–Landauer sur Mathlib pur | Mosaïque · `∑ 01+02+11+14` |
+| **08** | [`nrs3-cristales`](https://github.com/naype888-cloud/nrs3-cristales) | Symétries et réseaux cristallins | Mosaïque · `01+07 → 08` |
+| **09** | [`nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | Chaîne tight-binding et table périodique | Mosaïque · `01+08 → 09` |
+| **10** | [`nrs3-completude`](https://github.com/naype888-cloud/nrs3-completude) | Complétude constructive et clôture | Mosaïque · `01..09 → 10` |
+| **11** | [`nrs3-bekenstein`](https://github.com/naype888-cloud/nrs3-bekenstein) | Borne d'entropie de Bekenstein | Fusionné dans `06` et `07` |
+| **12** | [`nrs3-de-sitter`](https://github.com/naype888-cloud/nrs3-de-sitter) | Horizon de de Sitter et paires `+/-` | Fusionné dans `06` |
+| **13** | [`nrs3-rovelli-lqg`](https://github.com/naype888-cloud/nrs3-rovelli-lqg) | Gravité quantique à boucles (LQG) | Fusionné dans `06` |
+| **14** | [`nrs3-landauer-carnot`](https://github.com/naype888-cloud/nrs3-landauer-carnot) | Coût minimal d'effacement Landauer–Carnot | Fusionné dans `07` |
+| **15–27** | [`marco-teorico`](https://github.com/naype888-cloud/marco-teorico) | Paquet unifié du contrafuerte (13 modules) | Socle auxiliaire |
+| **15** | [`nrs3-penrose`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-penrose) | Effondrement gravitationnel de Diósi–Penrose | Dans `marco-teorico` |
+| **16** | [`nrs3-uncertainty-cone`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-uncertainty-cone) | Cône d'incertitude causal `SL(2, ℂ)` | Dans `marco-teorico` |
+| **17** | [`nrs3-defect-curvature`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-defect-curvature) | Courbure par défauts sur réseau | Dans `marco-teorico` |
+| **18** | [`nrs3-hopf`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-hopf) | Fibration de Hopf en NRS³ | Dans `marco-teorico` |
+| **19** | [`nrs3-poincare`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-poincare) | Groupe et symétrie de Poincaré | Dans `marco-teorico` |
+| **20** | [`nrs3-pauli-dirac`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-pauli-dirac) | Spineurs de Pauli–Dirac discrets | Dans `marco-teorico` |
+| **21** | [`nrs3-pauli`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-pauli) | Matrices et algèbre de Pauli | Dans `marco-teorico` |
+| **22** | [`nrs3-hidrogeno`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-hidrogeno) | Spectre et cube 3D de l'hydrogène | Dans `marco-teorico` |
+| **23** | [`nrs3-tritoro`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-tritoro) | Géométrie sur tritore `T³` | Dans `marco-teorico` |
+| **24** | [`nrs3-cramer-rao`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-cramer-rao) | Borne de base de Cramér–Rao | Dans `marco-teorico` |
+| **25** | [`nrs3-cube`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-cube) | Cube canonique NRS³ | Dans `marco-teorico` |
+| **26** | [`nrs3-dark`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-dark) | Secteur sombre / fluctuation | Dans `marco-teorico` |
+| **27** | [`nrs3-variations`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-variations) | Calcul variationnel discret | Dans `marco-teorico` |
+| **28** | [`lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | Journal des preuves Lean 4 / Physlib | Journal technique |
+| **29** | [`BACQM-NRS3`](https://github.com/naype888-cloud/BACQM-NRS3) | Archive historique fondatrice | Archive |
+| **30** | [`physlib`](https://github.com/naype888-cloud/physlib) | Contributions amont à `Physlib` | 53 PRs fusionnées |
 
 </details>
 
