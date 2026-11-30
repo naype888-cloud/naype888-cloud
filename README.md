@@ -50,18 +50,6 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 ---
 
 <details>
-<summary><b>🔒 00 · Substrat &amp; Moteur d'Exécution Propriétaire (Kernel &amp; Hardware Engine) — <i>Cliquer pour déplier le protocole d'accès</i></b></summary>
-<br>
-
-> **Substrat bare-metal et modules du noyau Linux :**  
-> Les modules de basse latence (`nava_brain`, `nava_zzram`) et la régulation dynamique de mémoire constituent la propriété industrielle et le moteur d'exécution propriétaire de BACQM Systems.  
-> L'ensemble des fondements mathématiques et des modèles satellites sont publiés en libre accès. Pour les spécifications techniques, les bancs d'essai et le protocole d'évaluation matérielle sous accord de confidentialité stricte (NDA) :  
-> 
-> 🔗 👉 [**Accéder au protocole d'évaluation et banc d'essai dans `naype888-cloud/bacqm-systems`**](https://github.com/naype888-cloud/bacqm-systems#-acc%C3%A8s-au-substrat-bare-metal--banc-dessai-d%C3%A9monstrations--programmes-pilotes)
-
-</details>
-
-<details>
 <summary><b>📑 Index complet &amp; Contrefort (00–30) — <i>Cliquer pour déplier la table numérotée et les clés de synthèse</i></b></summary>
 <br>
 
@@ -99,6 +87,18 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 | **28** | [`lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | Journal des preuves Lean 4 / Physlib | Journal technique |
 | **29** | [`BACQM-NRS3`](https://github.com/naype888-cloud/BACQM-NRS3) | Archive historique fondatrice | Archive |
 | **30** | [`physlib`](https://github.com/naype888-cloud/physlib) | Contributions amont à `Physlib` | 53 PRs fusionnées |
+
+</details>
+
+<details>
+<summary><b>🔒 00 · Substrat &amp; Moteur d'Exécution Propriétaire (Kernel &amp; Hardware Engine) — <i>Cliquer pour déplier le protocole d'accès</i></b></summary>
+<br>
+
+> **Substrat bare-metal et modules du noyau Linux :**  
+> Les modules de basse latence (`nava_brain`, `nava_zzram`) et la régulation dynamique de mémoire constituent la propriété industrielle et le moteur d'exécution propriétaire de BACQM Systems.  
+> L'ensemble des fondements mathématiques et des modèles satellites sont publiés en libre accès. Pour les spécifications techniques, les bancs d'essai et le protocole d'évaluation matérielle sous accord de confidentialité stricte (NDA) :  
+> 
+> 🔗 👉 [**Accéder au protocole d'évaluation et banc d'essai dans `naype888-cloud/bacqm-systems`**](https://github.com/naype888-cloud/bacqm-systems#-acc%C3%A8s-au-substrat-bare-metal--banc-dessai-d%C3%A9monstrations--programmes-pilotes)
 
 </details>
 
