@@ -16,18 +16,18 @@ Avant toute physique, le socle construit dans `Mathlib` est de l'algèbre pure d
 
 <div align="center">
 
-<a href="https://github.com/naype888-cloud/lean4-commits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-lean4-commits-header.svg"><img src="assets/cards/00-physlib-lean4-commits-header.svg" alt="00 · Physlib et lean4-commits (53 PRs fusionnées)" width="768"></picture></a><br>
-<a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-nrs3-golab.svg"><img src="assets/cards/02-nrs3-golab.svg" alt="02 · nrs3-golab" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-proper-time-general-relativity.svg"><img src="assets/cards/03-proper-time-general-relativity.svg" alt="03 · Proper-Time-General-Relativity" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-mandelstam-tamm-cramer-rao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/04-mandelstam-tamm-cramer-rao.svg"><img src="assets/cards/04-mandelstam-tamm-cramer-rao.svg" alt="04 · nrs3-mandelstam-tamm-cramer-rao" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/YM-By-Perelmans-surgery-method"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/05-ym-perelman-surgery.svg"><img src="assets/cards/05-ym-perelman-surgery.svg" alt="05 · YM-By-Perelmans-surgery-method" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-horizonte-bits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/06-nrs3-horizonte-bits.svg"><img src="assets/cards/06-nrs3-horizonte-bits.svg" alt="06 · nrs3-horizonte-bits" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/nrs3-quantum-information"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/07-nrs3-quantum-information.svg"><img src="assets/cards/07-nrs3-quantum-information.svg" alt="07 · nrs3-quantum-information" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-cristales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/08-nrs3-cristales.svg"><img src="assets/cards/08-nrs3-cristales.svg" alt="08 · nrs3-cristales" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/nrs3-tightbinding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/09-nrs3-tightbinding.svg"><img src="assets/cards/09-nrs3-tightbinding.svg" alt="09 · nrs3-tightbinding" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/nrs3-completude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/10-nrs3-completude.svg"><img src="assets/cards/10-nrs3-completude.svg" alt="10 · nrs3-completude" width="380"></picture></a><br>
-<a href="https://github.com/naype888-cloud/bacqm-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/bacqm-systems-footer.svg"><img src="assets/cards/bacqm-systems-footer.svg" alt="bacqm-systems · Substrat et Moteur" width="768"></picture></a>
+<a href="https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · Physlib · 53 PRs fusionnées" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-nrs3-golab.svg"><img src="assets/cards/02-nrs3-golab.svg" alt="02 · nrs3-golab" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-proper-time-general-relativity.svg"><img src="assets/cards/03-proper-time-general-relativity.svg" alt="03 · Proper-Time-General-Relativity" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/nrs3-mandelstam-tamm-cramer-rao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/04-mandelstam-tamm-cramer-rao.svg"><img src="assets/cards/04-mandelstam-tamm-cramer-rao.svg" alt="04 · nrs3-mandelstam-tamm-cramer-rao" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/YM-By-Perelmans-surgery-method"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/05-ym-perelman-surgery.svg"><img src="assets/cards/05-ym-perelman-surgery.svg" alt="05 · YM-By-Perelmans-surgery-method" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/nrs3-horizonte-bits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/06-nrs3-horizonte-bits.svg"><img src="assets/cards/06-nrs3-horizonte-bits.svg" alt="06 · nrs3-horizonte-bits" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-quantum-information"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/07-nrs3-quantum-information.svg"><img src="assets/cards/07-nrs3-quantum-information.svg" alt="07 · nrs3-quantum-information" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/nrs3-cristales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/08-nrs3-cristales.svg"><img src="assets/cards/08-nrs3-cristales.svg" alt="08 · nrs3-cristales" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-tightbinding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/09-nrs3-tightbinding.svg"><img src="assets/cards/09-nrs3-tightbinding.svg" alt="09 · nrs3-tightbinding" width="380"></picture></a><br>
+<a href="https://github.com/naype888-cloud/nrs3-completude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/10-nrs3-completude.svg"><img src="assets/cards/10-nrs3-completude.svg" alt="10 · nrs3-completude" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/bacqm-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/11-bacqm-systems.svg"><img src="assets/cards/11-bacqm-systems.svg" alt="11 · bacqm-systems" width="380"></picture></a>
 
 **Eduardo Nava Hernández**  
 
@@ -56,7 +56,7 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 
 | # | Dépôt | Thème / Fonction | Rôle dans le système |
 |:--:|:--|:--|:--|
-| **00** | [`lean4-commits`](https://github.com/naype888-cloud/lean4-commits) & [`physlib`](https://github.com/naype888-cloud/physlib) | Socle Lean 4 et 53 PRs fusionnées dans `Physlib` | En-tête (2 colonnes) |
+| **00** | [`53 PRs Physlib`](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud) | Socle Lean 4 et 53 PRs fusionnées dans `Physlib` | Mosaïque · `00` |
 | **01** | [`nava-robertson-schrodinger`](https://github.com/naype888-cloud/nava-robertson-schrodinger) | Incertitude élémentaire dimensionnelle | Mosaïque · Socle `01` |
 | **02** | [`nrs3-golab`](https://github.com/naype888-cloud/nrs3-golab) | Inégalité de Gołąb–Ehrenfest sur réseau | Mosaïque · `01 → 02` |
 | **03** | [`Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity) | Temps propre relativiste et relativité générale discrète | Mosaïque · `01+02 → 03` |
@@ -86,7 +86,7 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 | **26** | [`nrs3-dark`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-dark) | Secteur sombre / fluctuation | Dans `marco-teorico` |
 | **27** | [`nrs3-variations`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-variations) | Calcul variationnel discret | Dans `marco-teorico` |
 | **28** | [`BACQM-NRS3`](https://github.com/naype888-cloud/BACQM-NRS3) | Archive historique fondatrice | Archive |
-| **29** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | Pied de mosaïque (2 colonnes) |
+| **29** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | Mosaïque · `11` |
 
 </details>
 
