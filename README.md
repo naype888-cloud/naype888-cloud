@@ -237,6 +237,10 @@ Le théorème central [`TotalUnifiedGap.totalUnifiedGap_pos`](https://github.com
 
 ## 🔬 Les Résultats : Théorèmes Vérifiés par Machine (`0 sorry`)
 
+<details>
+<summary><b>🔬 Les Résultats : Théorèmes Vérifiés par Machine (0 sorry) (18 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
+
 | Théorème Lean 4 | Énoncé | Origine |
 |:---|:---|:---:|
 | `TotalUnifiedGap.YM_mass_gap_wightman` | ∃ Δ > 0, E({p ∈ V̄₊ : 0 < p₀ < Δ}) = 0 | TotalUnifiedGap |
@@ -257,6 +261,8 @@ Le théorème central [`TotalUnifiedGap.totalUnifiedGap_pos`](https://github.com
 | `TightBindingChain.mandelstamTammRatio_maxCurrentState` | ⟨J⟩² / (4·Var(H)·Var(X)) = 1/C_N² dans l'état de courant maximal | Physlib #1739 |
 | `AlgState.covarianceForm_map_le` | Φ(X)⋆Φ(X) ≤ Φ(X⋆X) ⇒ C_ω(ΦX, ΦX) ≤ C_ω′(X, X) | Physlib #1844 |
 | `Fermion.Dirac.isLeast_size_isCliffordFamily` | {γ^μ, γ^ν} = 2η^{μν} : la plus petite taille n des matrices est 4 | Physlib #1768 |
+
+</details>
 
 ---
 
