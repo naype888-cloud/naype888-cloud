@@ -42,7 +42,7 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 
 [![Lean 4](https://img.shields.io/badge/Lean_4-v4.35%20%2F%20v4.36-blue.svg?style=flat-square)](https://leanprover.github.io/)
 [![Mathlib](https://img.shields.io/badge/Mathlib-v%C3%A9rifi%C3%A9-2ea44f.svg?style=flat-square)](https://github.com/leanprover-community/mathlib4)
-[![Kernel Status](https://img.shields.io/badge/Kernel-0%20sorry%20%7C%20ZFC-brightgreen.svg?style=flat-square)](https://github.com/naype888-cloud/lean4-commits)
+[![Kernel Status](https://img.shields.io/badge/Kernel-0%20sorry%20%7C%20ZFC-brightgreen.svg?style=flat-square)](https://github.com/naype888-cloud/marco-teorico/tree/main/lean4-commits)
 [![Physlib](https://img.shields.io/badge/Physlib-53%20PRs%20Fusionn%C3%A9es-brightgreen.svg?style=flat-square)](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud)
 [![Portail 3D](https://img.shields.io/badge/Simulateur_3D-Preuves_%26_Physique-00b4d8.svg?style=for-the-badge&logo=three.js&labelColor=0d1117&logoColor=white)](https://naype888-cloud.github.io/YM-By-Perelmans-surgery-method/)
 
@@ -67,11 +67,11 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 | **08** | [`nrs3-cristales`](https://github.com/naype888-cloud/nrs3-cristales) | Symétries et réseaux cristallins | Mosaïque · `01+07 → 08` |
 | **09** | [`nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | Chaîne à liaisons fortes et table périodique | Mosaïque · `01+08 → 09` |
 | **10** | [`nrs3-completude`](https://github.com/naype888-cloud/nrs3-completude) | Complétude constructive et clôture | Mosaïque · `01..09 → 10` |
-| **11** | [`nrs3-bekenstein`](https://github.com/naype888-cloud/nrs3-bekenstein) | Borne d'entropie de Bekenstein | Fusionné dans `06` et `07` |
-| **12** | [`nrs3-de-sitter`](https://github.com/naype888-cloud/nrs3-de-sitter) | Horizon de de Sitter et paires `+/-` | Fusionné dans `06` |
-| **13** | [`nrs3-rovelli-lqg`](https://github.com/naype888-cloud/nrs3-rovelli-lqg) | Gravité quantique à boucles (LQG) | Fusionné dans `06` |
-| **14** | [`nrs3-landauer-carnot`](https://github.com/naype888-cloud/nrs3-landauer-carnot) | Coût minimal d'effacement Landauer–Carnot | Fusionné dans `07` |
-| **15–27** | [`marco-teorico`](https://github.com/naype888-cloud/marco-teorico) | Paquet unifié du contrefort (13 modules) | Socle auxiliaire |
+| **11** | [`nrs3-bekenstein`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-bekenstein) | Borne d'entropie de Bekenstein | Fusionné dans `06` et `07` · Dans `marco-teorico` |
+| **12** | [`nrs3-de-sitter`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-de-sitter) | Horizon de de Sitter et paires `+/-` | Fusionné dans `06` · Dans `marco-teorico` |
+| **13** | [`nrs3-rovelli-lqg`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-rovelli-lqg) | Gravité quantique à boucles (LQG) | Fusionné dans `06` · Dans `marco-teorico` |
+| **14** | [`nrs3-landauer-carnot`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-landauer-carnot) | Coût minimal d'effacement Landauer–Carnot | Fusionné dans `07` · Dans `marco-teorico` |
+| **15–27** | [`marco-teorico`](https://github.com/naype888-cloud/marco-teorico) | **12 · Marco Teórico** — Paquet unifié (21 modules) | Socle auxiliaire (`12`) |
 | **15** | [`nrs3-penrose`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-penrose) | Effondrement gravitationnel de Diósi–Penrose | Dans `marco-teorico` |
 | **16** | [`nrs3-uncertainty-cone`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-uncertainty-cone) | Cône d'incertitude causal `SL(2, ℂ)` | Dans `marco-teorico` |
 | **17** | [`nrs3-defect-curvature`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-defect-curvature) | Courbure par défauts sur réseau | Dans `marco-teorico` |
@@ -85,7 +85,7 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 | **25** | [`nrs3-cube`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-cube) | Cube canonique NRS³ | Dans `marco-teorico` |
 | **26** | [`nrs3-dark`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-dark) | Secteur sombre / fluctuation | Dans `marco-teorico` |
 | **27** | [`nrs3-variations`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-variations) | Calcul variationnel discret | Dans `marco-teorico` |
-| **28** | [`BACQM-NRS3`](https://github.com/naype888-cloud/BACQM-NRS3) | Archive historique fondatrice | Archive |
+| **28** | [`BACQM-NRS3`](https://github.com/naype888-cloud/marco-teorico/tree/main/BACQM-NRS3) | Archive historique fondatrice | Dans `marco-teorico` |
 | **29** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | Mosaïque · `11` |
 
 </details>
