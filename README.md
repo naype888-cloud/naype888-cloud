@@ -14,7 +14,7 @@
     
 <div align="center">
 
-<a href="https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · Physlib · 54 PRs fusionnées" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/lean4-commits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · 61 PR Merged · Physlib + TauCeti" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a><br>
 <a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-nrs3-golab.svg"><img src="assets/cards/02-nrs3-golab.svg" alt="02 · nrs3-golab" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-proper-time-general-relativity.svg"><img src="assets/cards/03-proper-time-general-relativity.svg" alt="03 · Proper-Time-General-Relativity" width="380"></picture></a><br>
@@ -265,9 +265,9 @@ Le théorème central [`TotalUnifiedGap.totalUnifiedGap_pos`](https://github.com
 
 ---
 
-## 🏛️ Les Fondations Canoniques dans Physlib : 53 Pull Requests Fusionnées
+## 🏛️ Les Fondations Canoniques dans Physlib : 54 Pull Requests Fusionnées
 
-Le cadre formel complet est constitué des [**53 contributions (requêtes d'extraction) fusionnées**](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud) dans `leanprover-community/physlib`. Les canons sont les suivants :
+Le cadre formel complet est constitué des [**54 contributions (requêtes d'extraction) fusionnées**](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud) dans `leanprover-community/physlib`. Les canons sont les suivants :
 
 <div align="center">
 
@@ -345,7 +345,7 @@ L'ensemble des modules compile sous la base axiomatique standard de Lean 4 et Ma
 7. **Diósi, L.** (1987) / **Penrose, R.** (1996). *Sur le rôle de la gravitation dans la réduction de l'état quantique*. General Relativity and Gravitation, 28(5), 581–600.
 8. **Rovelli, C., & Smolin, L.** (1995). *Discrétisation de l'aire et du volume en gravitation quantique*. Nuclear Physics B, 442(3), 593–619.
 9. **Landauer, R.** (1961). *Irréversibilité et génération de chaleur dans le processus de calcul*. IBM Journal of Research and Development, 5(3), 183–191.
-10. **leanprover-community/physlib** (2026). *53 contributions fusionnées par naype888-cloud*. [Archive des contributions](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud).
+10. **leanprover-community/physlib** (2026). *54 contributions fusionnées par naype888-cloud*. [Archive des contributions](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud).
 
 ---
 
