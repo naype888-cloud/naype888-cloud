@@ -14,7 +14,7 @@
     
 <div align="center">
 
-<a href="https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_61.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · 61 PR Merged · Physlib + TauCeti" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_62.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · 62 PR Merged · Physlib + TauCeti" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a><br>
 <a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-nrs3-golab.svg"><img src="assets/cards/02-nrs3-golab.svg" alt="02 · nrs3-golab" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-proper-time-general-relativity.svg"><img src="assets/cards/03-proper-time-general-relativity.svg" alt="03 · Proper-Time-General-Relativity" width="380"></picture></a><br>
@@ -36,7 +36,7 @@ dimension de Hilbert d sur la fibre ℝ³ × S¹. L'écart spectral de masse de 
 noyau de preuve, indépendamment de toute validation institutionnelle du Clay.
 Côté systèmes, je bâtis de bout en bout : modules noyau Linux (nava_brain.ko, interface sysfs, compilation de noyaux GKI), services bas
 niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>Heritage R=0</code>) et modules `nrs3-*` formellement vérifiés.*
-*Formalisation certifiée en Lean 4 · `0 sorry` · 54 PRs fusionnées dans Physlib et 7 dans TauCeti*
+*Formalisation certifiée en Lean 4 · `0 sorry` · 54 PRs fusionnées dans Physlib et 8 dans TauCeti*
 
 [![Lean 4](https://img.shields.io/badge/Lean_4-v4.35%20%2F%20v4.36-blue.svg?style=flat-square)](https://leanprover.github.io/)
 [![Mathlib](https://img.shields.io/badge/Mathlib-v%C3%A9rifi%C3%A9-2ea44f.svg?style=flat-square)](https://github.com/leanprover-community/mathlib4)
