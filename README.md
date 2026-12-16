@@ -14,7 +14,7 @@
     
 <div align="center">
 
-<a href="https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_62.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · 62 PR Merged · Physlib + TauCeti" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_68.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · 68 PR Merged · Physlib + TauCeti" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a><br>
 <a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-nrs3-golab.svg"><img src="assets/cards/02-nrs3-golab.svg" alt="02 · nrs3-golab" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-proper-time-general-relativity.svg"><img src="assets/cards/03-proper-time-general-relativity.svg" alt="03 · Proper-Time-General-Relativity" width="380"></picture></a><br>
@@ -36,13 +36,13 @@ dimension de Hilbert d sur la fibre ℝ³ × S¹. L'écart spectral de masse de 
 noyau de preuve, indépendamment de toute validation institutionnelle du Clay.
 Côté systèmes, je bâtis de bout en bout : modules noyau Linux (nava_brain.ko, interface sysfs, compilation de noyaux GKI), services bas
 niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>Heritage R=0</code>) et modules `nrs3-*` formellement vérifiés.*
-*Formalisation certifiée en Lean 4 · `0 sorry` · 54 PRs fusionnées dans Physlib et 8 dans TauCeti*
+*Formalisation certifiée en Lean 4 · `0 sorry` · 54 PRs fusionnées dans Physlib et 14 dans TauCeti*
 
 [![Lean 4](https://img.shields.io/badge/Lean_4-v4.35%20%2F%20v4.36-blue.svg?style=flat-square)](https://leanprover.github.io/)
 [![Mathlib](https://img.shields.io/badge/Mathlib-v%C3%A9rifi%C3%A9-2ea44f.svg?style=flat-square)](https://github.com/leanprover-community/mathlib4)
 [![Kernel Status](https://img.shields.io/badge/Kernel-0%20sorry%20%7C%20ZFC-brightgreen.svg?style=flat-square)](https://github.com/naype888-cloud/marco-teorico/tree/main/lean4-commits)
 [![Physlib](https://img.shields.io/badge/Physlib-54%20PRs%20Fusionn%C3%A9es-brightgreen.svg?style=flat-square)](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud)
-[![TauCeti](https://img.shields.io/badge/TauCeti-7%20PRs%20Fusionn%C3%A9es-blue.svg?style=flat-square)](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Anaype888-cloud+%22Merged+by+Bors%22+in%3Atitle)
+[![TauCeti](https://img.shields.io/badge/TauCeti-14%20PRs%20Fusionn%C3%A9es-blue.svg?style=flat-square)](https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_68.md)
 [![Portail 3D](https://img.shields.io/badge/Simulateur_3D-Preuves_%26_Physique-00b4d8.svg?style=for-the-badge&logo=three.js&labelColor=0d1117&logoColor=white)](https://naype888-cloud.github.io/YM-By-Perelmans-surgery-method/)
 
 </div>
@@ -55,7 +55,7 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 
 | # | Dépôt | Thème / Fonction | Rôle dans le système |
 |:--:|:--|:--|:--|
-| **00** | [`54 PRs Physlib`](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud) · [`7 PRs TauCeti`](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Anaype888-cloud+%22Merged+by+Bors%22+in%3Atitle) | Socle `Lean 4` : 54 PRs fusionnées dans `Physlib` et 7 dans `TauCeti` | Mosaïque · `00` |
+| **00** | [`54 PRs Physlib`](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud) · [`10 PRs TauCeti`](https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr+author%3Anaype888-cloud+%22Merged+by+Bors%22+in%3Atitle) · [`4 TauCetiRoadmap`](https://github.com/TauCetiProject/TauCetiRoadmap/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud) | Socle `Lean 4` : 54 PRs fusionnées dans `Physlib`, 10 dans `TauCeti` et 4 dans `TauCetiRoadmap` | Mosaïque · `00` |
 | **01** | [`nava-robertson-schrodinger`](https://github.com/naype888-cloud/nava-robertson-schrodinger) | Incertitude élémentaire dimensionnelle | Mosaïque · Socle `01` |
 | **02** | [`nrs3-golab`](https://github.com/naype888-cloud/nrs3-golab) | Inégalité de Gołąb–Ehrenfest sur réseau | Mosaïque · `01 → 02` |
 | **03** | [`Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity) | Temps propre relativiste et relativité générale discrète | Mosaïque · `01+02 → 03` |
