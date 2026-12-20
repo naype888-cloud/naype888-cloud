@@ -14,7 +14,7 @@
     
 <div align="center">
 
-<a href="https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_68.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · 68 PR Merged · Physlib + TauCeti" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_76.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/00-physlib-merged-prs.svg"><img src="assets/cards/00-physlib-merged-prs.svg" alt="00 · 76 PR Merged · Physlib + TauCeti" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/nava-robertson-schrodinger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/01-nava-robertson-schrodinger.svg"><img src="assets/cards/01-nava-robertson-schrodinger.svg" alt="01 · nava-robertson-schrodinger" width="380"></picture></a><br>
 <a href="https://github.com/naype888-cloud/nrs3-golab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/02-nrs3-golab.svg"><img src="assets/cards/02-nrs3-golab.svg" alt="02 · nrs3-golab" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/Proper-Time-General-Relativity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/03-proper-time-general-relativity.svg"><img src="assets/cards/03-proper-time-general-relativity.svg" alt="03 · Proper-Time-General-Relativity" width="380"></picture></a><br>
@@ -42,7 +42,7 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 [![Mathlib](https://img.shields.io/badge/Mathlib-v%C3%A9rifi%C3%A9-2ea44f.svg?style=flat-square)](https://github.com/leanprover-community/mathlib4)
 [![Kernel Status](https://img.shields.io/badge/Kernel-0%20sorry%20%7C%20ZFC-brightgreen.svg?style=flat-square)](https://github.com/naype888-cloud/marco-teorico/tree/main/lean4-commits)
 [![Physlib](https://img.shields.io/badge/Physlib-54%20PRs%20Fusionn%C3%A9es-brightgreen.svg?style=flat-square)](https://github.com/leanprover-community/physlib/pulls?q=is%3Apr+is%3Amerged+author%3Anaype888-cloud)
-[![TauCeti](https://img.shields.io/badge/TauCeti-14%20PRs%20Fusionn%C3%A9es-blue.svg?style=flat-square)](https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_68.md)
+[![TauCeti](https://img.shields.io/badge/TauCeti-22%20PRs%20Fusionn%C3%A9es-blue.svg?style=flat-square)](https://github.com/naype888-cloud/lean4-commits/blob/main/merged/LES_76.md)
 [![Portail 3D](https://img.shields.io/badge/Simulateur_3D-Preuves_%26_Physique-00b4d8.svg?style=for-the-badge&logo=three.js&labelColor=0d1117&logoColor=white)](https://naype888-cloud.github.io/YM-By-Perelmans-surgery-method/)
 
 </div>
