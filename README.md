@@ -36,7 +36,7 @@ dimension de Hilbert d sur la fibre ℝ³ × S¹. L'écart spectral de masse de 
 noyau de preuve, indépendamment de toute validation institutionnelle du Clay.
 Côté systèmes, je bâtis de bout en bout : modules noyau Linux (nava_brain.ko, interface sysfs, compilation de noyaux GKI), services bas
 niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>Heritage R=0</code>) et modules `nrs3-*` formellement vérifiés.*
-*Formalisation certifiée en Lean 4 · `0 sorry` · 54 PRs fusionnées dans Physlib et 14 dans TauCeti*
+*Formalisation certifiée en Lean 4 · `0 sorry` · 54 PRs fusionnées dans Physlib et 22 dans TauCeti*
 
 [![Lean 4](https://img.shields.io/badge/Lean_4-v4.35%20%2F%20v4.36-blue.svg?style=flat-square)](https://leanprover.github.io/)
 [![Mathlib](https://img.shields.io/badge/Mathlib-v%C3%A9rifi%C3%A9-2ea44f.svg?style=flat-square)](https://github.com/leanprover-community/mathlib4)
