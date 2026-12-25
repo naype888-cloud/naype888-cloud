@@ -25,7 +25,9 @@
 <a href="https://github.com/naype888-cloud/nrs3-quantum-information"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/08-nrs3-quantum-information.svg"><img src="assets/cards/08-nrs3-quantum-information.svg" alt="08 · nrs3-quantum-information" width="380"></picture></a>
 <a href="https://github.com/naype888-cloud/nrs3-tightbinding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/09-nrs3-cristales-tightbinding.svg"><img src="assets/cards/09-nrs3-cristales-tightbinding.svg" alt="09 · nrs3-cristales + nrs3-tightbinding" width="380"></picture></a><br>
 <a href="https://github.com/naype888-cloud/nrs3-completude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/10-nrs3-completude.svg"><img src="assets/cards/10-nrs3-completude.svg" alt="10 · nrs3-completude" width="380"></picture></a>
-<a href="https://github.com/naype888-cloud/bacqm-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/11-bacqm-systems.svg"><img src="assets/cards/11-bacqm-systems.svg" alt="11 · bacqm-systems" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/nrs3-squatterman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/11-nrs3-squatterman.svg"><img src="assets/cards/11-nrs3-squatterman.svg" alt="11 · nrs3-squatterman" width="380"></picture></a><br>
+<a href="https://github.com/kakin-lean/Kakin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/12-kakin.svg"><img src="assets/cards/12-kakin.svg" alt="12 · Kakin" width="380"></picture></a>
+<a href="https://github.com/naype888-cloud/bacqm-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cards/13-bacqm-systems.svg"><img src="assets/cards/13-bacqm-systems.svg" alt="13 · bacqm-systems" width="380"></picture></a>
 
 **Eduardo Nava Hernández**  
 
@@ -50,7 +52,7 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 ---
 
 <details>
-<summary><b>📑 Index complet &amp; Contrefort (00–29) — <i>Cliquer pour déplier la table numérotée et les clés de synthèse</i></b></summary>
+<summary><b>📑 Index complet &amp; Contrefort (00–31) — <i>Cliquer pour déplier la table numérotée et les clés de synthèse</i></b></summary>
 <br>
 
 | # | Dépôt | Thème / Fonction | Rôle dans le système |
@@ -66,26 +68,28 @@ niveau en C, Rust et Python, protocole de contexte partagé multi-agents (<code>
 | **08** | [`nrs3-quantum-information`](https://github.com/naype888-cloud/nrs3-quantum-information) | Pont Bekenstein–Landauer sur `Mathlib` seul | Mosaïque · `∑ 01+02+11+14` |
 | **09** | [`nrs3-cristales`](https://github.com/naype888-cloud/nrs3-cristales) + [`nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | Symétries cristallines, chaîne à liaisons fortes et table périodique (H–Og) | Mosaïque · `01+08 → 09` |
 | **10** | [`nrs3-completude`](https://github.com/naype888-cloud/nrs3-completude) | Complétude constructive et clôture | Mosaïque · `01..09 → 10` |
-| **11** | [`nrs3-bekenstein`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-bekenstein) | Borne d'entropie de Bekenstein | Fusionné dans `05` et `08` · Dans `marco-teorico` |
-| **12** | [`nrs3-de-sitter`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-de-sitter) | Horizon cosmologique de de Sitter et paires `+/-` | Fusionné dans `05` · Dans `marco-teorico` |
-| **13** | [`nrs3-rovelli-lqg`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-rovelli-lqg) | Gravité quantique à boucles (LQG) | Fusionné dans `05` · Dans `marco-teorico` |
-| **14** | [`nrs3-landauer-carnot`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-landauer-carnot) | Coût minimal d'effacement de l'information (Landauer–Carnot) | Fusionné dans `08` · Dans `marco-teorico` |
-| **15–27** | [`marco-teorico`](https://github.com/naype888-cloud/marco-teorico) | **12 · Marco Teórico** — Paquet unifié (21 modules) | Socle auxiliaire (`12`) |
-| **15** | [`nrs3-penrose`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-penrose) | Effondrement gravitationnel de Diósi–Penrose | Dans `marco-teorico` |
-| **16** | [`nrs3-uncertainty-cone`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-uncertainty-cone) | Cône d'incertitude causal `SL(2, ℂ)` | Dans `marco-teorico` |
-| **17** | [`nrs3-defect-curvature`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-defect-curvature) | Courbure par défauts sur réseau | Dans `marco-teorico` |
-| **18** | [`nrs3-hopf`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-hopf) | Fibration de Hopf en NRS³ | Dans `marco-teorico` |
-| **19** | [`nrs3-poincare`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-poincare) | Groupe et symétrie de Poincaré | Dans `marco-teorico` |
-| **20** | [`nrs3-pauli-dirac`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-pauli-dirac) | Spineurs de Pauli–Dirac discrets | Dans `marco-teorico` |
-| **21** | [`nrs3-pauli`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-pauli) | Matrices et algèbre de Pauli | Dans `marco-teorico` |
-| **22** | [`nrs3-hidrogeno`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-hidrogeno) | Spectre et cube 3D de l'hydrogène | Dans `marco-teorico` |
-| **23** | [`nrs3-tritoro`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-tritoro) | Géométrie sur tritore `T³` | Dans `marco-teorico` |
-| **24** | [`nrs3-cramer-rao`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-cramer-rao) | Borne de base de Cramér–Rao | Dans `marco-teorico` |
-| **25** | [`nrs3-cube`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-cube) | Cube canonique NRS³ | Dans `marco-teorico` |
-| **26** | [`nrs3-dark`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-dark) | Secteur sombre / fluctuation | Dans `marco-teorico` |
-| **27** | [`nrs3-variations`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-variations) | Calcul variationnel discret | Dans `marco-teorico` |
-| **28** | [`BACQM-NRS3`](https://github.com/naype888-cloud/marco-teorico/tree/main/BACQM-NRS3) | Archive historique fondatrice | Dans `marco-teorico` |
-| **29** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | Mosaïque · `11` |
+| **11** | [`nrs3-squatterman`](https://github.com/naype888-cloud/nrs3-squatterman) | Squatter Man : Dougherty, saut chiral de Dirac–Yukawa (4 ∣ N), électron–positron sans gluons et simulateur 3D | Mosaïque · `07+08+09 → 11` |
+| **12** | [`Kakin`](https://github.com/kakin-lean/Kakin) | Bibliothèque Lean 4 unifiée sur `Mathlib` seul (175 modules, `0 sorry`, CI `--wfail`) | Mosaïque · `Socle 01..11` |
+| **13** | [`nrs3-bekenstein`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-bekenstein) | Borne d'entropie de Bekenstein | Fusionné dans `05` et `08` · Dans `marco-teorico` |
+| **14** | [`nrs3-de-sitter`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-de-sitter) | Horizon cosmologique de de Sitter et paires `+/-` | Fusionné dans `05` · Dans `marco-teorico` |
+| **15** | [`nrs3-rovelli-lqg`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-rovelli-lqg) | Gravité quantique à boucles (LQG) | Fusionné dans `05` · Dans `marco-teorico` |
+| **16** | [`nrs3-landauer-carnot`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-landauer-carnot) | Coût minimal d'effacement de l'information (Landauer–Carnot) | Fusionné dans `08` · Dans `marco-teorico` |
+| **17–29** | [`marco-teorico`](https://github.com/naype888-cloud/marco-teorico) | **12 · Marco Teórico** — Paquet unifié (21 modules) | Socle auxiliaire (`12`) |
+| **17** | [`nrs3-penrose`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-penrose) | Effondrement gravitationnel de Diósi–Penrose | Dans `marco-teorico` |
+| **18** | [`nrs3-uncertainty-cone`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-uncertainty-cone) | Cône d'incertitude causal `SL(2, ℂ)` | Dans `marco-teorico` |
+| **19** | [`nrs3-defect-curvature`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-defect-curvature) | Courbure par défauts sur réseau | Dans `marco-teorico` |
+| **20** | [`nrs3-hopf`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-hopf) | Fibration de Hopf en NRS³ | Dans `marco-teorico` |
+| **21** | [`nrs3-poincare`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-poincare) | Groupe et symétrie de Poincaré | Dans `marco-teorico` |
+| **22** | [`nrs3-pauli-dirac`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-pauli-dirac) | Spineurs de Pauli–Dirac discrets | Dans `marco-teorico` |
+| **23** | [`nrs3-pauli`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-pauli) | Matrices et algèbre de Pauli | Dans `marco-teorico` |
+| **24** | [`nrs3-hidrogeno`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-hidrogeno) | Spectre et cube 3D de l'hydrogène | Dans `marco-teorico` |
+| **25** | [`nrs3-tritoro`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-tritoro) | Géométrie sur tritore `T³` | Dans `marco-teorico` |
+| **26** | [`nrs3-cramer-rao`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-cramer-rao) | Borne de base de Cramér–Rao | Dans `marco-teorico` |
+| **27** | [`nrs3-cube`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-cube) | Cube canonique NRS³ | Dans `marco-teorico` |
+| **28** | [`nrs3-dark`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-dark) | Secteur sombre / fluctuation | Dans `marco-teorico` |
+| **29** | [`nrs3-variations`](https://github.com/naype888-cloud/marco-teorico/tree/main/nrs3-variations) | Calcul variationnel discret | Dans `marco-teorico` |
+| **30** | [`BACQM-NRS3`](https://github.com/naype888-cloud/marco-teorico/tree/main/BACQM-NRS3) | Archive historique fondatrice | Dans `marco-teorico` |
+| **31** | [`bacqm-systems`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel et moteur noyau | Mosaïque · `13` |
 
 </details>
 
